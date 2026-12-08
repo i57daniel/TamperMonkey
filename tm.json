@@ -1,0 +1,207 @@
+{
+  "version": "1",
+  "scripts": [
+    {
+      "name": "RoofLink Notes - Linkify URLs",
+      "uuid": "a0bab81a-a682-4a1c-95e1-d7c87fab5cd2",
+      "enabled": true,
+      "position": 10,
+      "file_url": "https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20Notes%20-%20Linkify%20URLs.user.js",
+      "source": "Ly8gPT1Vc2VyU2NyaXB0PT0KLy8gQG5hbWUgICAgICAgICBSb29mTGluayBOb3RlcyAtIExpbmtpZnkgVVJMcwovLyBAbmFtZXNwYWNlICAgIGk1N3Jvb2YKLy8gQHZlcnNpb24gICAgICAxLjIKLy8gQGRlc2NyaXB0aW9uICBUdXJuIHBsYWluLXRleHQgVVJMcyBpbnRvIGNsaWNrYWJsZSBsaW5rcyBvbiBSb29mTGluayBqb2Igbm90ZXMKLy8gQG1hdGNoICAgICAgICBodHRwczovL3Jvb2YubGluay8qCi8vIEBtYXRjaCAgICAgICAgaHR0cHM6Ly93d3cucm9vZi5saW5rLyoKLy8gQGdyYW50ICAgICAgICBub25lCi8vIEB1cGRhdGVVUkwgICAgaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2k1N2RhbmllbC9UYW1wZXJNb25rZXkvbWFpbi9Sb29mTGluayUyME5vdGVzJTIwLSUyMExpbmtpZnklMjBVUkxzLnVzZXIuanMKLy8gQGRvd25sb2FkVVJMICBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vaTU3ZGFuaWVsL1RhbXBlck1vbmtleS9tYWluL1Jvb2ZMaW5rJTIwTm90ZXMlMjAtJTIwTGlua2lmeSUyMFVSTHMudXNlci5qcwovLyA9PS9Vc2VyU2NyaXB0PT0KCigoKSA9PiB7CiAgInVzZSBzdHJpY3QiOwoKICBjb25zdCBVUkxfUkUgPSAvXGIoKD86aHR0cHM/OlwvXC98d3d3XC4pW15cczw+IiddKykvZ2k7CiAgY29uc3QgVEFSR0VUX1NFTEVDVE9SID0gIi5zdGlja3ktdGFibGUgLmNyZWF0ZV9lbGVtZW50X3RleHQiOwogIGNvbnN0IE5PVEVTX1BBVEhfUkUgPSAvXlwvam9ic1wvW14vXStcL25vdGVzXC8/JC87CgogIGZ1bmN0aW9uIGlzTm90ZXNQYWdlKCkgewogICAgcmV0dXJuIE5PVEVTX1BBVEhfUkUudGVzdChsb2NhdGlvbi5wYXRobmFtZSk7CiAgfQoKICBmdW5jdGlvbiBjbGVhblVybChyYXcpIHsKICAgIGNvbnN0IHRyYWlsaW5nID0gcmF3Lm1hdGNoKC9bKSwuOzohP10rJC8pPy5bMF0gfHwgIiI7CiAgICBjb25zdCB0ZXh0ID0gdHJhaWxpbmcgPyByYXcuc2xpY2UoMCwgLXRyYWlsaW5nLmxlbmd0aCkgOiByYXc7CiAgICBjb25zdCBocmVmID0gdGV4dC5zdGFydHNXaXRoKCJ3d3cuIikgPyBgaHR0cHM6Ly8ke3RleHR9YCA6IHRleHQ7CiAgICByZXR1cm4geyB0ZXh0LCBocmVmLCB0cmFpbGluZyB9OwogIH0KCiAgZnVuY3Rpb24gbGlua2lmeVRleHROb2RlKHRleHROb2RlKSB7CiAgICBjb25zdCB0ZXh0ID0gdGV4dE5vZGUubm9kZVZhbHVlOwogICAgVVJMX1JFLmxhc3RJbmRleCA9IDA7CiAgICBpZiAoIVVSTF9SRS50ZXN0KHRleHQpKSByZXR1cm47CiAgICBVUkxfUkUubGFzdEluZGV4ID0gMDsKCiAgICBjb25zdCBmcmFnID0gZG9jdW1lbnQuY3JlYXRlRG9jdW1lbnRGcmFnbWVudCgpOwogICAgbGV0IGxhc3RJbmRleCA9IDA7CiAgICBsZXQgbWF0Y2g7CgogICAgd2hpbGUgKChtYXRjaCA9IFVSTF9SRS5leGVjKHRleHQpKSAhPT0gbnVsbCkgewogICAgICBjb25zdCByYXcgPSBtYXRjaFswXTsKICAgICAgY29uc3Qgc3RhcnQgPSBtYXRjaC5pbmRleDsKCiAgICAgIGZyYWcuYXBwZW5kKGRvY3VtZW50LmNyZWF0ZVRleHROb2RlKHRleHQuc2xpY2UobGFzdEluZGV4LCBzdGFydCkpKTsKCiAgICAgIGNvbnN0IHsgdGV4dDogbGlua1RleHQsIGhyZWYsIHRyYWlsaW5nIH0gPSBjbGVhblVybChyYXcpOwoKICAgICAgY29uc3QgYSA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoImEiKTsKICAgICAgYS5ocmVmID0gaHJlZjsKICAgICAgYS50ZXh0Q29udGVudCA9IGxpbmtUZXh0OwogICAgICBhLnRhcmdldCA9ICJfYmxhbmsiOwogICAgICBhLnJlbCA9ICJub29wZW5lciBub3JlZmVycmVyIjsKICAgICAgYS5zdHlsZS5jb2xvciA9ICIjMGY2MmZlIjsKICAgICAgYS5zdHlsZS50ZXh0RGVjb3JhdGlvbiA9ICJ1bmRlcmxpbmUiOwoKICAgICAgZnJhZy5hcHBlbmQoYSk7CiAgICAgIGlmICh0cmFpbGluZykgZnJhZy5hcHBlbmQoZG9jdW1lbnQuY3JlYXRlVGV4dE5vZGUodHJhaWxpbmcpKTsKCiAgICAgIGxhc3RJbmRleCA9IHN0YXJ0ICsgcmF3Lmxlbmd0aDsKICAgIH0KCiAgICBmcmFnLmFwcGVuZChkb2N1bWVudC5jcmVhdGVUZXh0Tm9kZSh0ZXh0LnNsaWNlKGxhc3RJbmRleCkpKTsKICAgIHRleHROb2RlLnBhcmVudE5vZGUucmVwbGFjZUNoaWxkKGZyYWcsIHRleHROb2RlKTsKICB9CgogIGZ1bmN0aW9uIGxpbmtpZnlFbGVtZW50KGVsKSB7CiAgICBpZiAoIWVsIHx8IGVsLmRhdGFzZXQudXJsTGlua2lmaWVkID09PSAiMSIpIHJldHVybjsKCiAgICBVUkxfUkUubGFzdEluZGV4ID0gMDsKICAgIGlmICghVVJMX1JFLnRlc3QoZWwudGV4dENvbnRlbnQgfHwgIiIpKSByZXR1cm47CiAgICBVUkxfUkUubGFzdEluZGV4ID0gMDsKCiAgICBjb25zdCB3YWxrZXIgPSBkb2N1bWVudC5jcmVhdGVUcmVlV2Fsa2VyKGVsLCBOb2RlRmlsdGVyLlNIT1dfVEVYVCwgewogICAgICBhY2NlcHROb2RlKG5vZGUpIHsKICAgICAgICBjb25zdCBwYXJlbnQgPSBub2RlLnBhcmVudEVsZW1lbnQ7CiAgICAgICAgaWYgKCFwYXJlbnQgfHwgcGFyZW50LmNsb3Nlc3QoImEsIHRleHRhcmVhLCBpbnB1dCwgYnV0dG9uIikpIHsKICAgICAgICAgIHJldHVybiBOb2RlRmlsdGVyLkZJTFRFUl9SRUpFQ1Q7CiAgICAgICAgfQoKICAgICAgICBVUkxfUkUubGFzdEluZGV4ID0gMDsKICAgICAgICByZXR1cm4gVVJMX1JFLnRlc3Qobm9kZS5ub2RlVmFsdWUpCiAgICAgICAgICA/IE5vZGVGaWx0ZXIuRklMVEVSX0FDQ0VQVAogICAgICAgICAgOiBOb2RlRmlsdGVyLkZJTFRFUl9SRUpFQ1Q7CiAgICAgIH0KICAgIH0pOwoKICAgIGNvbnN0IG5vZGVzID0gW107CiAgICB3aGlsZSAod2Fsa2VyLm5leHROb2RlKCkpIG5vZGVzLnB1c2god2Fsa2VyLmN1cnJlbnROb2RlKTsKCiAgICBub2Rlcy5mb3JFYWNoKGxpbmtpZnlUZXh0Tm9kZSk7CiAgICBlbC5kYXRhc2V0LnVybExpbmtpZmllZCA9ICIxIjsKICB9CgogIGZ1bmN0aW9uIHJ1bihyb290ID0gZG9jdW1lbnQpIHsKICAgIGlmICghaXNOb3Rlc1BhZ2UoKSkgcmV0dXJuOwogICAgcm9vdC5xdWVyeVNlbGVjdG9yQWxsPy4oVEFSR0VUX1NFTEVDVE9SKS5mb3JFYWNoKGxpbmtpZnlFbGVtZW50KTsKICB9CgogIHJ1bigpOwoKICBjb25zdCBvYnNlcnZlciA9IG5ldyBNdXRhdGlvbk9ic2VydmVyKG11dGF0aW9ucyA9PiB7CiAgICBmb3IgKGNvbnN0IG11dGF0aW9uIG9mIG11dGF0aW9ucykgewogICAgICBmb3IgKGNvbnN0IG5vZGUgb2YgbXV0YXRpb24uYWRkZWROb2RlcykgewogICAgICAgIGlmIChub2RlLm5vZGVUeXBlICE9PSAxKSBjb250aW51ZTsKCiAgICAgICAgaWYgKG5vZGUubWF0Y2hlcz8uKFRBUkdFVF9TRUxFQ1RPUikpIHsKICAgICAgICAgIGxpbmtpZnlFbGVtZW50KG5vZGUpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICBydW4obm9kZSk7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfSk7CgogIG9ic2VydmVyLm9ic2VydmUoZG9jdW1lbnQuYm9keSwgewogICAgY2hpbGRMaXN0OiB0cnVlLAogICAgc3VidHJlZTogdHJ1ZQogIH0pOwoKICBmdW5jdGlvbiBoYW5kbGVSb3V0ZUNoYW5nZSgpIHsKICAgIHNldFRpbWVvdXQoKCkgPT4gcnVuKCksIDApOwogIH0KCiAgZm9yIChjb25zdCBtZXRob2Qgb2YgWyJwdXNoU3RhdGUiLCAicmVwbGFjZVN0YXRlIl0pIHsKICAgIGNvbnN0IG9yaWdpbmFsID0gaGlzdG9yeVttZXRob2RdOwogICAgaGlzdG9yeVttZXRob2RdID0gZnVuY3Rpb24gKC4uLmFyZ3MpIHsKICAgICAgY29uc3QgcmVzdWx0ID0gb3JpZ2luYWwuYXBwbHkodGhpcywgYXJncyk7CiAgICAgIGhhbmRsZVJvdXRlQ2hhbmdlKCk7CiAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9OwogIH0KCiAgYWRkRXZlbnRMaXN0ZW5lcigicG9wc3RhdGUiLCBoYW5kbGVSb3V0ZUNoYW5nZSk7Cn0pKCk7Cg==",
+      "options": {
+        "check_for_updates": true,
+        "comment": null,
+        "compat_foreach": false,
+        "compat_metadata": false,
+        "compat_powerful_this": null,
+        "compat_wrappedjsobject": false,
+        "compatopts_for_requires": true,
+        "noframes": null,
+        "override": {
+          "merge_connects": true,
+          "merge_excludes": true,
+          "merge_includes": true,
+          "merge_matches": true,
+          "orig_connects": [],
+          "orig_excludes": [],
+          "orig_includes": [],
+          "orig_matches": [
+            "https://roof.link/*",
+            "https://www.roof.link/*"
+          ],
+          "orig_noframes": null,
+          "orig_run_at": "document-idle",
+          "orig_run_in": [],
+          "orig_tags": [],
+          "use_blockers": [],
+          "use_connects": [],
+          "use_excludes": [],
+          "use_includes": [],
+          "use_matches": []
+        },
+        "run_at": null,
+        "run_in": null,
+        "sandbox": null,
+        "tags": [],
+        "unwrap": null,
+        "user_modified": 1794508756303
+      },
+      "storage": {
+        "ts": 1777642060731,
+        "data": {}
+      }
+    },
+    {
+      "name": "ROOF.link - Hard Lock Header Name + Address Title",
+      "uuid": "2309d271-7cf9-436c-8885-a7a7151a990b",
+      "enabled": true,
+      "position": 11,
+      "file_url": "https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/ROOF.link%20-%20Hard%20Lock%20Header%20Name%20%2B%20Address%20Title.user.js",
+      "source": "Ly8gPT1Vc2VyU2NyaXB0PT0KLy8gQG5hbWUgICAgICAgICBST09GLmxpbmsgLSBIYXJkIExvY2sgSGVhZGVyIE5hbWUgKyBBZGRyZXNzIFRpdGxlCi8vIEBuYW1lc3BhY2UgICAgaHR0cDovL3RhbXBlcm1vbmtleS5uZXQvCi8vIEB2ZXJzaW9uICAgICAgNS4xLjAKLy8gQGRlc2NyaXB0aW9uICBMb2NrcyB0YWIgdGl0bGUgdG8gIjxjdXN0b21lciBoZWFkaW5nPiAtIDxhZGRyZXNzIGhlYWRpbmc+IiBhbmQgc3Vydml2ZXMgU1BBIG5hdmlnYXRpb24KLy8gQG1hdGNoICAgICAgICBodHRwczovL3Jvb2YubGluay8qCi8vIEBtYXRjaCAgICAgICAgaHR0cHM6Ly93d3cucm9vZi5saW5rLyoKLy8gQHJ1bi1hdCAgICAgICBkb2N1bWVudC1zdGFydAovLyBAZ3JhbnQgICAgICAgIG5vbmUKLy8gQHVwZGF0ZVVSTCAgICBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vaTU3ZGFuaWVsL1RhbXBlck1vbmtleS9tYWluL1JPT0YubGluayUyMC0lMjBIYXJkJTIwTG9jayUyMEhlYWRlciUyME5hbWUlMjAlMkIlMjBBZGRyZXNzJTIwVGl0bGUudXNlci5qcwovLyBAZG93bmxvYWRVUkwgIGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9pNTdkYW5pZWwvVGFtcGVyTW9ua2V5L21haW4vUk9PRi5saW5rJTIwLSUyMEhhcmQlMjBMb2NrJTIwSGVhZGVyJTIwTmFtZSUyMCUyQiUyMEFkZHJlc3MlMjBUaXRsZS51c2VyLmpzCi8vID09L1VzZXJTY3JpcHQ9PQoKKCgpID0+IHsKICAndXNlIHN0cmljdCc7CgogIGNvbnN0IEpPQl9QQVRIX1JFID0gL15cL2pvYnNcL1xkKyhcL3wkKS9pOwogIGNvbnN0IEJMT0NLX1RJVExFX1JFID0gL14oeW91IGhhdmUgbmV3IG5vdGVzXC4/fFwuXC5cLnx0b29scykkL2k7CgogIGxldCBsb2NrZWRUaXRsZSA9ICcnOwogIGxldCBsYXN0VXJsID0gbG9jYXRpb24uaHJlZjsKCiAgY29uc3QgcmVhbFRpdGxlID0gT2JqZWN0LmdldE93blByb3BlcnR5RGVzY3JpcHRvcihEb2N1bWVudC5wcm90b3R5cGUsICd0aXRsZScpOwoKICBPYmplY3QuZGVmaW5lUHJvcGVydHkoZG9jdW1lbnQsICd0aXRsZScsIHsKICAgIGNvbmZpZ3VyYWJsZTogdHJ1ZSwKICAgIGdldCgpIHsKICAgICAgcmV0dXJuIGxvY2tlZFRpdGxlIHx8IHJlYWxUaXRsZS5nZXQuY2FsbChkb2N1bWVudCk7CiAgICB9LAogICAgc2V0KHYpIHsKICAgICAgY29uc3QgdCA9ICh2ID8/ICcnKS50b1N0cmluZygpLnRyaW0oKTsKICAgICAgaWYgKCF0IHx8IEJMT0NLX1RJVExFX1JFLnRlc3QodCkpIHJldHVybjsKCiAgICAgIGlmIChsb2NrZWRUaXRsZSAmJiBKT0JfUEFUSF9SRS50ZXN0KGxvY2F0aW9uLnBhdGhuYW1lKSkgewogICAgICAgIHJlYWxUaXRsZS5zZXQuY2FsbChkb2N1bWVudCwgbG9ja2VkVGl0bGUpOwogICAgICAgIHJldHVybjsKICAgICAgfQoKICAgICAgY29uc3QgYm9vdCA9IHQuaW5jbHVkZXMoJ3wnKSA/IHQuc3BsaXQoJ3wnKS5wb3AoKS50cmltKCkgOiB0OwogICAgICBpZiAoYm9vdCAmJiAhQkxPQ0tfVElUTEVfUkUudGVzdChib290KSkgewogICAgICAgIHJlYWxUaXRsZS5zZXQuY2FsbChkb2N1bWVudCwgYm9vdCk7CiAgICAgIH0KICAgIH0KICB9KTsKCiAgZnVuY3Rpb24gY2xlYW4ocykgewogICAgcmV0dXJuIChzIHx8ICcnKS5yZXBsYWNlKC9ccysvZywgJyAnKS50cmltKCk7CiAgfQoKICBmdW5jdGlvbiBnZXROYW1lQW5kQWRkcmVzc0Zyb21IZWFkZXIoKSB7CiAgICBjb25zdCBtYXBzTGluayA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoCiAgICAgICdhW2hyZWZePSJodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvZGlyLz9hcGk9MSZkZXN0aW5hdGlvbj0iXScKICAgICk7CgogICAgaWYgKCFtYXBzTGluaykgcmV0dXJuIHsgbmFtZTogJycsIGFkZHJlc3M6ICcnIH07CgogICAgbGV0IGNvbnRhaW5lciA9IG1hcHNMaW5rOwoKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgNSAmJiBjb250YWluZXIucGFyZW50RWxlbWVudDsgaSsrKSB7CiAgICAgIGNvbnRhaW5lciA9IGNvbnRhaW5lci5wYXJlbnRFbGVtZW50OwogICAgfQoKICAgIGNvbnN0IGxpbmVzID0gKGNvbnRhaW5lci5pbm5lclRleHQgfHwgJycpCiAgICAgIC5zcGxpdCgnXG4nKQogICAgICAubWFwKGNsZWFuKQogICAgICAuZmlsdGVyKEJvb2xlYW4pCiAgICAgIC5maWx0ZXIobCA9PiAhL15jb3B5IGpvYiQvaS50ZXN0KGwpKQogICAgICAuZmlsdGVyKGwgPT4gIS9eZGlyZWN0aW9ucyQvaS50ZXN0KGwpKTsKCiAgICBjb25zdCBuYW1lID0gbGluZXNbMF0gfHwgJyc7CiAgICBjb25zdCBhZGRyZXNzID0gbGluZXNbMV0gfHwgJyc7CgogICAgaWYgKCFuYW1lIHx8ICFhZGRyZXNzKSByZXR1cm4geyBuYW1lOiAnJywgYWRkcmVzczogJycgfTsKICAgIGlmIChCTE9DS19USVRMRV9SRS50ZXN0KG5hbWUpIHx8IEJMT0NLX1RJVExFX1JFLnRlc3QoYWRkcmVzcykpIHJldHVybiB7IG5hbWU6ICcnLCBhZGRyZXNzOiAnJyB9OwoKICAgIHJldHVybiB7IG5hbWUsIGFkZHJlc3MgfTsKICB9CgogIGZ1bmN0aW9uIGNvbXB1dGVBbmRMb2NrVGl0bGUoKSB7CiAgICBpZiAoIUpPQl9QQVRIX1JFLnRlc3QobG9jYXRpb24ucGF0aG5hbWUpKSByZXR1cm47CgogICAgY29uc3QgeyBuYW1lLCBhZGRyZXNzIH0gPSBnZXROYW1lQW5kQWRkcmVzc0Zyb21IZWFkZXIoKTsKICAgIGlmICghbmFtZSB8fCAhYWRkcmVzcykgcmV0dXJuOwoKICAgIGNvbnN0IGZ1bGwgPSBgJHtuYW1lfSAtICR7YWRkcmVzc31gOwoKICAgIGlmIChmdWxsICE9PSBsb2NrZWRUaXRsZSkgewogICAgICBsb2NrZWRUaXRsZSA9IGZ1bGw7CiAgICAgIHJlYWxUaXRsZS5zZXQuY2FsbChkb2N1bWVudCwgbG9ja2VkVGl0bGUpOwogICAgfQogIH0KCiAgZnVuY3Rpb24gaGFuZGxlVXJsQ2hhbmdlKCkgewogICAgaWYgKGxvY2F0aW9uLmhyZWYgPT09IGxhc3RVcmwpIHJldHVybjsKCiAgICBsYXN0VXJsID0gbG9jYXRpb24uaHJlZjsKICAgIGxvY2tlZFRpdGxlID0gJyc7CgogICAgLy8gTGV0IHRoZSBuZXcgcGFnZSByZW5kZXIgYmVmb3JlIGdyYWJiaW5nIHRoZSBoZWFkZXIKICAgIHNldFRpbWVvdXQoY29tcHV0ZUFuZExvY2tUaXRsZSwgMjUwKTsKICAgIHNldFRpbWVvdXQoY29tcHV0ZUFuZExvY2tUaXRsZSwgNzUwKTsKICAgIHNldFRpbWVvdXQoY29tcHV0ZUFuZExvY2tUaXRsZSwgMTUwMCk7CiAgfQoKICBzZXRJbnRlcnZhbCgoKSA9PiB7CiAgICBoYW5kbGVVcmxDaGFuZ2UoKTsKICAgIGNvbXB1dGVBbmRMb2NrVGl0bGUoKTsKICB9LCAzMDApOwoKfSkoKTs=",
+      "options": {
+        "check_for_updates": true,
+        "comment": null,
+        "compat_foreach": false,
+        "compat_metadata": false,
+        "compat_powerful_this": null,
+        "compat_wrappedjsobject": false,
+        "compatopts_for_requires": true,
+        "noframes": null,
+        "override": {
+          "merge_connects": true,
+          "merge_excludes": true,
+          "merge_includes": true,
+          "merge_matches": true,
+          "orig_connects": [],
+          "orig_excludes": [],
+          "orig_includes": [],
+          "orig_matches": [
+            "https://roof.link/*",
+            "https://www.roof.link/*"
+          ],
+          "orig_noframes": null,
+          "orig_run_at": "document-start",
+          "orig_run_in": [],
+          "orig_tags": [],
+          "use_blockers": [],
+          "use_connects": [],
+          "use_excludes": [],
+          "use_includes": [],
+          "use_matches": []
+        },
+        "run_at": null,
+        "run_in": null,
+        "sandbox": null,
+        "tags": [],
+        "unwrap": null,
+        "user_modified": 1777672841827
+      },
+      "storage": {
+        "ts": 1777672690558,
+        "data": {}
+      }
+    },
+    {
+      "name": "RoofLink - Disable Search Autofill",
+      "uuid": "53c3bf03-4d58-4ee7-9c50-627f6df91cd3",
+      "enabled": true,
+      "position": 12,
+      "file_url": "https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Disable%20Search%20Autofill.user.js",
+      "source": "Ly8gPT1Vc2VyU2NyaXB0PT0KLy8gQG5hbWUgICAgICAgICBSb29mTGluayAtIERpc2FibGUgU2VhcmNoIEF1dG9maWxsCi8vIEBuYW1lc3BhY2UgICAgaHR0cHM6Ly9pNTdyb29mLmNvbS8KLy8gQHZlcnNpb24gICAgICAxLjAuMQovLyBAZGVzY3JpcHRpb24gIERpc2FibGVzIGJyb3dzZXIgYXV0b2ZpbGwgc3VnZ2VzdGlvbnMgZm9yIHRoZSBSb29mTGluayBkZXNrdG9wIHNlYXJjaCBiYXIgb25seS4KLy8gQG1hdGNoICAgICAgICBodHRwczovL3Jvb2YubGluay8qCi8vIEBtYXRjaCAgICAgICAgaHR0cHM6Ly93d3cucm9vZi5saW5rLyoKLy8gQG1hdGNoICAgICAgICBodHRwczovL2FwcC5yb29mLmxpbmsvKgovLyBAbWF0Y2ggICAgICAgIGh0dHBzOi8vd3d3LmFwcC5yb29mLmxpbmsvKgovLyBAcnVuLWF0ICAgICAgIGRvY3VtZW50LXN0YXJ0Ci8vIEBncmFudCAgICAgICAgbm9uZQovLyBAdXBkYXRlVVJMICAgIGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9pNTdkYW5pZWwvVGFtcGVyTW9ua2V5L21haW4vUm9vZkxpbmslMjAtJTIwRGlzYWJsZSUyMFNlYXJjaCUyMEF1dG9maWxsLnVzZXIuanMKLy8gQGRvd25sb2FkVVJMICBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vaTU3ZGFuaWVsL1RhbXBlck1vbmtleS9tYWluL1Jvb2ZMaW5rJTIwLSUyMERpc2FibGUlMjBTZWFyY2glMjBBdXRvZmlsbC51c2VyLmpzCi8vID09L1VzZXJTY3JpcHQ9PQoKKGZ1bmN0aW9uICgpIHsKICAidXNlIHN0cmljdCI7CgogIGNvbnN0IFNFQVJDSF9TRUxFQ1RPUiA9ICdpbnB1dCNzZWFyY2gtYmFyLWRlc2t0b3AuYngtLXNlYXJjaC1pbnB1dFt0eXBlPSJ0ZXh0Il0nOwoKICBmdW5jdGlvbiBkaXNhYmxlQXV0b2ZpbGwoaW5wdXQpIHsKICAgIGlmICghKGlucHV0IGluc3RhbmNlb2YgSFRNTElucHV0RWxlbWVudCkpIHJldHVybiBmYWxzZTsKCiAgICBpbnB1dC5zZXRBdHRyaWJ1dGUoImF1dG9jb21wbGV0ZSIsICJvZmYiKTsKICAgIGlucHV0LnNldEF0dHJpYnV0ZSgiYXV0b2NvcnJlY3QiLCAib2ZmIik7CiAgICBpbnB1dC5zZXRBdHRyaWJ1dGUoImF1dG9jYXBpdGFsaXplIiwgIm9mZiIpOwogICAgaW5wdXQuc2V0QXR0cmlidXRlKCJzcGVsbGNoZWNrIiwgImZhbHNlIik7CiAgICBpbnB1dC5zZXRBdHRyaWJ1dGUoImRhdGEtbHBpZ25vcmUiLCAidHJ1ZSIpOwogICAgaW5wdXQuc2V0QXR0cmlidXRlKCJkYXRhLWZvcm0tdHlwZSIsICJvdGhlciIpOwoKICAgIHJldHVybiB0cnVlOwogIH0KCiAgZnVuY3Rpb24gcnVuKHJvb3QgPSBkb2N1bWVudCkgewogICAgY29uc3QgaW5wdXRzID0gcm9vdC5xdWVyeVNlbGVjdG9yQWxsCiAgICAgID8gcm9vdC5xdWVyeVNlbGVjdG9yQWxsKFNFQVJDSF9TRUxFQ1RPUikKICAgICAgOiBbXTsKCiAgICBmb3IgKGNvbnN0IGlucHV0IG9mIGlucHV0cykgewogICAgICBkaXNhYmxlQXV0b2ZpbGwoaW5wdXQpOwogICAgfQogIH0KCiAgZnVuY3Rpb24gc3RhcnRPYnNlcnZlcigpIHsKICAgIGlmICghZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50KSByZXR1cm47CgogICAgcnVuKGRvY3VtZW50KTsKCiAgICBuZXcgTXV0YXRpb25PYnNlcnZlcigobXV0YXRpb25zKSA9PiB7CiAgICAgIGZvciAoY29uc3QgbXV0YXRpb24gb2YgbXV0YXRpb25zKSB7CiAgICAgICAgZm9yIChjb25zdCBub2RlIG9mIG11dGF0aW9uLmFkZGVkTm9kZXMpIHsKICAgICAgICAgIGlmICghKG5vZGUgaW5zdGFuY2VvZiBFbGVtZW50KSkgY29udGludWU7CgogICAgICAgICAgaWYgKG5vZGUubWF0Y2hlcz8uKFNFQVJDSF9TRUxFQ1RPUikpIHsKICAgICAgICAgICAgZGlzYWJsZUF1dG9maWxsKG5vZGUpOwogICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcnVuKG5vZGUpOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgfSkub2JzZXJ2ZShkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQsIHsKICAgICAgY2hpbGRMaXN0OiB0cnVlLAogICAgICBzdWJ0cmVlOiB0cnVlLAogICAgfSk7CiAgfQoKICBpZiAoZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50KSB7CiAgICBzdGFydE9ic2VydmVyKCk7CiAgfSBlbHNlIHsKICAgIG5ldyBNdXRhdGlvbk9ic2VydmVyKChfLCBvYnNlcnZlcikgPT4gewogICAgICBpZiAoIWRvY3VtZW50LmRvY3VtZW50RWxlbWVudCkgcmV0dXJuOwogICAgICBvYnNlcnZlci5kaXNjb25uZWN0KCk7CiAgICAgIHN0YXJ0T2JzZXJ2ZXIoKTsKICAgIH0pLm9ic2VydmUoZG9jdW1lbnQsIHsgY2hpbGRMaXN0OiB0cnVlLCBzdWJ0cmVlOiB0cnVlIH0pOwogIH0KfSkoKTsK",
+      "options": {
+        "check_for_updates": true,
+        "comment": null,
+        "compat_foreach": false,
+        "compat_metadata": false,
+        "compat_powerful_this": null,
+        "compat_wrappedjsobject": false,
+        "compatopts_for_requires": true,
+        "noframes": null,
+        "override": {
+          "merge_connects": true,
+          "merge_excludes": true,
+          "merge_includes": true,
+          "merge_matches": true,
+          "orig_connects": [],
+          "orig_excludes": [],
+          "orig_includes": [],
+          "orig_matches": [
+            "https://roof.link/*",
+            "https://www.roof.link/*",
+            "https://app.roof.link/*",
+            "https://www.app.roof.link/*"
+          ],
+          "orig_noframes": null,
+          "orig_run_at": "document-start",
+          "orig_run_in": [],
+          "orig_tags": [],
+          "use_blockers": [],
+          "use_connects": [],
+          "use_excludes": [],
+          "use_includes": [],
+          "use_matches": []
+        },
+        "run_at": null,
+        "run_in": null,
+        "sandbox": null,
+        "tags": [],
+        "unwrap": null,
+        "user_modified": 1783521389299
+      },
+      "storage": {
+        "ts": 1783521256602,
+        "data": {}
+      }
+    },
+    {
+      "name": "RoofLink - Show All Notes Lite",
+      "uuid": "235bb3d0-61c4-4711-a05c-de10f636cc64",
+      "enabled": true,
+      "position": 13,
+      "file_url": "https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Show%20All%20Notes%20Lite.user.js",
+      "source": "Ly8gPT1Vc2VyU2NyaXB0PT0KLy8gQG5hbWUgICAgICAgICBSb29mTGluayAtIFNob3cgQWxsIE5vdGVzIExpdGUKLy8gQG5hbWVzcGFjZSAgICBodHRwczovL2k1N3Jvb2YuY29tLwovLyBAdmVyc2lvbiAgICAgIDEuMC4wCi8vIEBkZXNjcmlwdGlvbiAgUmVxdWVzdHMgdXAgdG8gMTAwMCBSb29mTGluayBqb2Igbm90ZXMgYXQgb25jZS4KLy8gQG1hdGNoICAgICAgICBodHRwczovL3Jvb2YubGluay8qCi8vIEBtYXRjaCAgICAgICAgaHR0cHM6Ly93d3cucm9vZi5saW5rLyoKLy8gQHJ1bi1hdCAgICAgICBkb2N1bWVudC1zdGFydAovLyBAZ3JhbnQgICAgICAgIG5vbmUKLy8gQHVwZGF0ZVVSTCAgICBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vaTU3ZGFuaWVsL1RhbXBlck1vbmtleS9tYWluL1Jvb2ZMaW5rJTIwLSUyMFNob3clMjBBbGwlMjBOb3RlcyUyMExpdGUudXNlci5qcwovLyBAZG93bmxvYWRVUkwgIGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9pNTdkYW5pZWwvVGFtcGVyTW9ua2V5L21haW4vUm9vZkxpbmslMjAtJTIwU2hvdyUyMEFsbCUyME5vdGVzJTIwTGl0ZS51c2VyLmpzCi8vID09L1VzZXJTY3JpcHQ9PQoKKCgpID0+IHsKICAidXNlIHN0cmljdCI7CgogIGNvbnN0IGtleXMgPSAibGltaXQscGFnZVNpemUscGFnZV9zaXplLHBlclBhZ2UscGVyX3BhZ2UsaXRlbXNQZXJQYWdlLGl0ZW1zX3Blcl9wYWdlLHNpemUsdGFrZSxyb3dzLGNvdW50LGZpcnN0LHBhZ2VbbGltaXRdIi5zcGxpdCgiLCIpOwoKICBmdW5jdGlvbiBmaXgodXJsKSB7CiAgICB0cnkgewogICAgICBjb25zdCB1ID0gbmV3IFVSTCh1cmwsIGxvY2F0aW9uLmhyZWYpOwogICAgICBpZiAoIS9eXC9qb2JzXC9cZCsoXC98JCkvLnRlc3QobG9jYXRpb24ucGF0aG5hbWUpIHx8ICEvbm90ZXM/L2kudGVzdCh1LnBhdGhuYW1lICsgdS5zZWFyY2gpKSByZXR1cm4gdXJsOwogICAgICBsZXQgY2hhbmdlZCA9IGZhbHNlOwogICAgICBrZXlzLmZvckVhY2goKGtleSkgPT4gewogICAgICAgIGlmICh1LnNlYXJjaFBhcmFtcy5oYXMoa2V5KSkgewogICAgICAgICAgdS5zZWFyY2hQYXJhbXMuc2V0KGtleSwgIjEwMDAiKTsKICAgICAgICAgIGNoYW5nZWQgPSB0cnVlOwogICAgICAgIH0KICAgICAgfSk7CiAgICAgIHJldHVybiBjaGFuZ2VkID8gdS5ocmVmIDogdXJsOwogICAgfSBjYXRjaCAoZSkgewogICAgICByZXR1cm4gdXJsOwogICAgfQogIH0KCiAgY29uc3QgZmV0Y2hfID0gZmV0Y2g7CiAgZmV0Y2ggPSAoaW5wdXQsIGluaXQpID0+CiAgICBmZXRjaF8odHlwZW9mIGlucHV0ID09PSAic3RyaW5nIiA/IGZpeChpbnB1dCkgOiBpbnB1dCBpbnN0YW5jZW9mIFJlcXVlc3QgPyBuZXcgUmVxdWVzdChmaXgoaW5wdXQudXJsKSwgaW5wdXQpIDogaW5wdXQsIGluaXQpOwoKICBjb25zdCBvcGVuID0gWE1MSHR0cFJlcXVlc3QucHJvdG90eXBlLm9wZW47CiAgWE1MSHR0cFJlcXVlc3QucHJvdG90eXBlLm9wZW4gPSBmdW5jdGlvbiAobWV0aG9kLCB1cmwpIHsKICAgIGFyZ3VtZW50c1sxXSA9IGZpeCh1cmwpOwogICAgcmV0dXJuIG9wZW4uYXBwbHkodGhpcywgYXJndW1lbnRzKTsKICB9Owp9KSgpOwo=",
+      "options": {
+        "check_for_updates": true,
+        "comment": null,
+        "compat_foreach": false,
+        "compat_metadata": false,
+        "compat_powerful_this": null,
+        "compat_wrappedjsobject": false,
+        "compatopts_for_requires": true,
+        "noframes": null,
+        "override": {
+          "merge_connects": true,
+          "merge_excludes": true,
+          "merge_includes": true,
+          "merge_matches": true,
+          "orig_connects": [],
+          "orig_excludes": [],
+          "orig_includes": [],
+          "orig_matches": [
+            "https://roof.link/*",
+            "https://www.roof.link/*"
+          ],
+          "orig_noframes": null,
+          "orig_run_at": "document-start",
+          "orig_run_in": [],
+          "orig_tags": [],
+          "use_blockers": [],
+          "use_connects": [],
+          "use_excludes": [],
+          "use_includes": [],
+          "use_matches": []
+        },
+        "run_at": null,
+        "run_in": null,
+        "sandbox": null,
+        "tags": [],
+        "unwrap": null,
+        "user_modified": 1789999077703
+      },
+      "storage": {
+        "ts": 1786373322979,
+        "data": {}
+      }
+    }
+  ]
+}
