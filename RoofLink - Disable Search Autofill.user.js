@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RoofLink - Disable Search Autofill
 // @namespace    https://i57roof.com/
-// @version      1.0.1
+// @version      1.0.2
 // @description  Disables browser autofill suggestions for the RoofLink desktop search bar only.
 // @match        https://roof.link/*
 // @match        https://www.roof.link/*
