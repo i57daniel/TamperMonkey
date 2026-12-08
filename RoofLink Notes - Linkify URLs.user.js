@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RoofLink Notes - Linkify URLs
 // @namespace    i57roof
-// @version      1.2
+// @version      1.2.1
 // @description  Turn plain-text URLs into clickable links on RoofLink job notes
 // @match        https://roof.link/*
 // @match        https://www.roof.link/*
