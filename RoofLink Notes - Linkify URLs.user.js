@@ -1,11 +1,12 @@
 // ==UserScript==
 // @name         RoofLink Notes - Linkify URLs
 // @namespace    i57roof
-// @version      1.2.2
+// @version      1.2.3
 // @description  Turn plain-text URLs into clickable links on RoofLink job notes
 // @match        https://roof.link/*
 // @match        https://www.roof.link/*
 // @grant        none
+// @homepageURL  https://github.com/i57daniel/TamperMonkey
 // @updateURL    https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20Notes%20-%20Linkify%20URLs.user.js
 // @downloadURL  https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20Notes%20-%20Linkify%20URLs.user.js
 // ==/UserScript==

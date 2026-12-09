@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RoofLink - Disable Search Autofill
 // @namespace    https://i57roof.com/
-// @version      1.0.3
+// @version      1.0.4
 // @description  Disables browser autofill suggestions for the RoofLink desktop search bar only.
 // @match        https://roof.link/*
 // @match        https://www.roof.link/*
@@ -9,6 +9,7 @@
 // @match        https://www.app.roof.link/*
 // @run-at       document-start
 // @grant        none
+// @homepageURL  https://github.com/i57daniel/TamperMonkey
 // @updateURL    https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Disable%20Search%20Autofill.user.js
 // @downloadURL  https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Disable%20Search%20Autofill.user.js
 // ==/UserScript==

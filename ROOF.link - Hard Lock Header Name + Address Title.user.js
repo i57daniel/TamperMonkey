@@ -1,12 +1,13 @@
 // ==UserScript==
 // @name         ROOF.link - Hard Lock Header Name + Address Title
 // @namespace    http://tampermonkey.net/
-// @version      5.1.0
+// @version      5.1.1
 // @description  Locks tab title to "<customer heading> - <address heading>" and survives SPA navigation
 // @match        https://roof.link/*
 // @match        https://www.roof.link/*
 // @run-at       document-start
 // @grant        none
+// @homepageURL  https://github.com/i57daniel/TamperMonkey
 // @updateURL    https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/ROOF.link%20-%20Hard%20Lock%20Header%20Name%20%2B%20Address%20Title.user.js
 // @downloadURL  https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/ROOF.link%20-%20Hard%20Lock%20Header%20Name%20%2B%20Address%20Title.user.js
 // ==/UserScript==

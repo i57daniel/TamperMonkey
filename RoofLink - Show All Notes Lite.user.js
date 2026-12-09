@@ -1,12 +1,13 @@
 // ==UserScript==
 // @name         RoofLink - Show All Notes Lite
 // @namespace    https://i57roof.com/
-// @version      1.0.0
+// @version      1.0.1
 // @description  Requests up to 1000 RoofLink job notes at once.
 // @match        https://roof.link/*
 // @match        https://www.roof.link/*
 // @run-at       document-start
 // @grant        none
+// @homepageURL  https://github.com/i57daniel/TamperMonkey
 // @updateURL    https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Show%20All%20Notes%20Lite.user.js
 // @downloadURL  https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Show%20All%20Notes%20Lite.user.js
 // ==/UserScript==
