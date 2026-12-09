@@ -8,21 +8,22 @@ TamperMonkey scripts for all I-57 Chrome users
 | [RoofLink - Disable Search Autofill](https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Disable%20Search%20Autofill.user.js) | 1.0.6 |
 | [RoofLink - Show All Notes Lite](https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Show%20All%20Notes%20Lite.user.js) | 1.0.1 |
 | [RoofLink Notes - Linkify URLs](https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20Notes%20-%20Linkify%20URLs.user.js) | 1.2.3 |
+| [RoofLink - Usage Receipt Link](https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/RoofLink%20-%20Usage%20Receipt%20Link.user.js) | 1.1.3 |
 
-The matching `.options.json` and `.storage.json` files are the original exports. Each hosted userscript uses its raw file on `main` for `@updateURL` and `@downloadURL`. Each script lists this GitHub project as its website. [tm.json](https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/tm.json) embeds those same scripts with their exported UUIDs, options and storage.
+The original four scripts have matching `.options.json` and `.storage.json` exports. Each hosted userscript uses its raw file on `main` for `@updateURL` and `@downloadURL`. Each script lists this GitHub project as its website. [tm.json](https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/tm.json) embeds the scripts and their provisioning settings.
 
 ## Chrome Admin Console
 
 Use a Tampermonkey build with the UUID reuse fix. The vendor documents it in [5.6.6242 Beta](https://www.tampermonkey.net/changelog.php?show=fcmf). Chrome stable 5.5.1 generates new UUIDs during managed import. Pilot the policy with the intended extension build and check that the enabled scripts run, re-provision in place and receive updates before wider rollout.
 
-In **Apps & extensions → Policy for extensions**, select the entry for the intended Tampermonkey build and use the JSON below. This policy provisions regular userscripts and allows Tampermonkey to start if provisioning fails. It schedules update checks every 12 hours, includes disabled scripts in those checks and enables automatic installation. All four scripts start enabled. See the [official enterprise deployment guide](https://www.tampermonkey.net/documentation.php?q=deploying).
+In **Apps & extensions → Policy for extensions**, select the entry for the intended Tampermonkey build and use the JSON below. This policy provisions regular userscripts and allows Tampermonkey to start if provisioning fails. It schedules update checks every 12 hours, includes disabled scripts in those checks and enables automatic installation. All five scripts start enabled. See the [official enterprise deployment guide](https://www.tampermonkey.net/documentation.php?q=deploying).
 
 ```json
 {
   "jsonImport": {
     "Value": [
       {
-        "hash": "1:a7a01c2d6b8fa03dec82c8902c3bd19be660fffd95ac9a2ea966eb4fa4825c14",
+        "hash": "1:125bdaca40881f2d6db736c4b795119354079d27fcdaedbf69a6eaadbd9e0ab3",
         "url": "https://raw.githubusercontent.com/i57daniel/TamperMonkey/main/tm.json",
         "haltOnError": false,
         "installAsSystemScripts": false
